@@ -13,6 +13,7 @@ return new class extends Migration
     {
         Schema::create('rols', function (Blueprint $table) {
             $table->id();
+            $table->string('name');
             $table->timestamps();
         });
     }
@@ -25,3 +26,4 @@ return new class extends Migration
         Schema::dropIfExists('rols');
     }
 };
+

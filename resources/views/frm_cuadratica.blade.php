@@ -6,9 +6,9 @@
     <title>Document</title>
 </head>
 <body>
-    <h1>Formulario cudratica..</h1>
+    <h1>Formulario cuadratica..</h1>
 
- <form action="{{route('cudratica.calcular')}}" method="POST" enctype="multipart/form-data">
+ <form action="{{route('cuadratica.calcular')}}" method="POST" enctype="multipart/form-data">
 
 
     @csrf

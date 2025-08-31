@@ -22,15 +22,16 @@ class CategoryController extends Controller
     }
     public function store(Request $request){
         $name=$request->name;
-        return "Guardando la categoria: ".$name;    
+        //return "Guardando la categoria: ".$name;    
 
-    $resul = new Category();
-
-          $resul->name=$request->name;
-         
-          $resul->Save();
-          return $resul;
+        $resul = new Category();
+        $resul->name=$request->name;
+        $resul->save();
+        return $resul;
 
 }
 
 }
+
+
+    

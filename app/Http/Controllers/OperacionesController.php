@@ -6,7 +6,16 @@ use Illuminate\Http\Request;
 use App\Models\Result;
 
 class OperacionesController extends Controller
+
+
 {
+
+  public function menu(){
+    return view('menu');
+  }
+  public function inicio(){
+    return view('inicio');
+  }
     public function sumar($num1,$num2){
 
         $resultado=$num1+$num2;
@@ -59,6 +68,28 @@ class OperacionesController extends Controller
 
 
     }
+   
+    function frmmultiplicar(){
+
+        return view('frm_multiplicar');
+
+    } 
+
+    function tablamultiplicar(Request $request){
+
+        echo "<h3>Tabla de multiplicar del numero $request </h3>";
+        $num=$request->num;
+        $resul=0;
+        
+
+        for($i=1;$i<=10;$i++){
+
+            $resul=$num*$i;
+            echo "$num x $i = $resul <br>";
+
+        }
+
+    } 
     
 
 
