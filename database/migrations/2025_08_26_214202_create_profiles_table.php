@@ -13,7 +13,11 @@ return new class extends Migration
     {
         Schema::create('profiles', function (Blueprint $table) {
             $table->id();
+            $table->string('titulo');
+            $table->text('biografia');
+            $table->string('website');
             $table->timestamps();
+
         });
     }
 

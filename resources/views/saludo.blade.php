@@ -6,6 +6,6 @@
     <title>Document</title>
 </head>
 <body>
-<h1>Hola a todos...</h1>
+<h1>Hola estos son ejercicios resueltos por Cristina Samboni Sandoval ADSO 2025...</h1>
 </body>
 </html>
